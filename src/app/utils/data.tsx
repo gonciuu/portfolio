@@ -27,12 +27,6 @@ export const navigationItems: NavigationItem[] = [
     children: 'About',
     href: '/#about',
   },
-  {
-    children: 'Nocadis',
-    href: 'https://nocadis.com',
-    target: '_blank',
-    rel: 'noopener noreferrer',
-  },
 ];
 
 export interface HrefProps {
@@ -292,7 +286,7 @@ export const journeys: JourneyInfo[] = [
       `${getExperienceYearsLabel(2020)} of experience with Flutter`,
       `${getExperienceYearsLabel(2021)} of experience in web development with React.js`,
       `${getExperienceYearsLabel(2023)} of experience in iOS development`,
-      'Currently working at Nocadis, developing robust mobile and web solutions',
+      'Currently developing robust mobile and web solutions with React and Flutter',
     ],
   },
 ];
